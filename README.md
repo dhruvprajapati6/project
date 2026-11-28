@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:00C9FF,20:92FE9D,40:6A5ACD,60:FF6FD8,80:FF512F,100:F9D423&text=PHP%20Registration%20System&fontSize=50&fontAlignY=40&animation=fadeIn&fontColor=ffffff"/>
 
-### 🔐 Modern User Registration System Using PHP & MySQL_Database
+### 🔐 Modern User Registration System Using PHP & MySQL
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=750&lines=Secure+Registration+System;PHP+%2B+MySQL+Project;Server-Side+Validation;Beginner+Friendly+Backend+Project;Built+with+Clean+Code+Practices"/>
 
